@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:02:39.121Z",
+  "updatedAt": "2026-12-02T02:29:57.454Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -16,6 +16,30 @@
     }
   ],
   "items": [
+    {
+      "id": "live-38e7ff912a88c8",
+      "title": "Crunchyroll Manga International Expansion Adds New Series on December 7 with One Piece, Jujutsu Kaisen and More",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "category": "Manga",
+      "source": "Crunchyroll News",
+      "img": "img/characters/yuta.webp",
+      "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
+      "readTime": 1,
+      "popularity": 90,
+      "url": "https://crunchyroll.com/news/announcements/2026/12/1/crunchyroll-manga-international-expansion-december-7-catalog",
+      "auto": true,
+      "content": [
+        "Crunchyroll News, bu Jujutsu Kaisen gelişmesini 1 Aralık 2026 tarihinde yayımladı.",
+        "Kaynağın özgün özeti: The updated catalog will release on December 7 for the U.K., Ireland, India, Australia, New Zealand",
+        "Bu madde otomatik canlı haber akışından alınmıştır. En güncel ve eksiksiz bilgi için aşağıdaki resmî kaynak düğmesini kullan."
+      ],
+      "highlights": [
+        "Otomatik canlı akış",
+        "Crunchyroll News",
+        "Kaynak bağlantısı doğrulandı"
+      ]
+    },
     {
       "id": "live-3448e3a7fcb1d5",
       "title": "Chainsaw Man, Jujutsu Kaisen, More Manga Rank on NYT November Bestseller List",
