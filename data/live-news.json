@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:29:57.454Z",
+  "updatedAt": "2026-12-03T07:21:02.594Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -26,7 +26,7 @@
       "img": "img/characters/yuta.webp",
       "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
       "readTime": 1,
-      "popularity": 90,
+      "popularity": 89,
       "url": "https://crunchyroll.com/news/announcements/2026/12/1/crunchyroll-manga-international-expansion-december-7-catalog",
       "auto": true,
       "content": [
