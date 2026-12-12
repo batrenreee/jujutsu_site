@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:21:02.594Z",
+  "updatedAt": "2026-12-12T09:34:30.159Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -16,6 +16,30 @@
     }
   ],
   "items": [
+    {
+      "id": "live-63f5802c6c0a41",
+      "title": "Spiritbox and Crunchyroll Collab on JUJUTSU KAISEN Merch Capsule",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T19:16:00.000Z",
+      "category": "Etkinlik",
+      "source": "Crunchyroll News",
+      "img": "img/characters/nobara.webp",
+      "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
+      "readTime": 1,
+      "popularity": 90,
+      "url": "https://crunchyroll.com/news/latest/2026/12/11/spiritbox-crunchyroll-jujutsu-kaisen-merch-capsule",
+      "auto": true,
+      "content": [
+        "Crunchyroll News, bu Jujutsu Kaisen gelişmesini 11 Aralık 2026 tarihinde yayımladı.",
+        "Kaynağın özgün özeti: Canadian metal band launches line of tees, long sleeves and hoodies",
+        "Bu madde otomatik canlı haber akışından alınmıştır. En güncel ve eksiksiz bilgi için aşağıdaki resmî kaynak düğmesini kullan."
+      ],
+      "highlights": [
+        "Otomatik canlı akış",
+        "Crunchyroll News",
+        "Kaynak bağlantısı doğrulandı"
+      ]
+    },
     {
       "id": "live-38e7ff912a88c8",
       "title": "Crunchyroll Manga International Expansion Adds New Series on December 7 with One Piece, Jujutsu Kaisen and More",
