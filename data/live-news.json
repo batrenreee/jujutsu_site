@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:12:38.762Z",
+  "updatedAt": "2026-12-19T12:07:58.852Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -16,6 +16,54 @@
     }
   ],
   "items": [
+    {
+      "id": "live-428021218b10a0",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:51:50.000Z",
+      "category": "Anime",
+      "source": "MyAnimeList News",
+      "img": "img/characters/gojo.webp",
+      "excerpt": "MyAnimeList News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
+      "readTime": 1,
+      "popularity": 90,
+      "url": "https://myanimelist.net/news/75069587?_location=rss",
+      "auto": true,
+      "content": [
+        "MyAnimeList News, bu Jujutsu Kaisen gelişmesini 19 Aralık 2026 tarihinde yayımladı.",
+        "Kaynağın özgün özeti: The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...",
+        "Bu madde otomatik canlı haber akışından alınmıştır. En güncel ve eksiksiz bilgi için aşağıdaki resmî kaynak düğmesini kullan."
+      ],
+      "highlights": [
+        "Otomatik canlı akış",
+        "MyAnimeList News",
+        "Kaynak bağlantısı doğrulandı"
+      ]
+    },
+    {
+      "id": "live-834903c37cae71",
+      "title": "JUJUTSU KAISEN Season 4 Anime Premieres in October 2027",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T07:04:00.000Z",
+      "category": "Anime",
+      "source": "Crunchyroll News",
+      "img": "img/characters/gojo.webp",
+      "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
+      "readTime": 1,
+      "popularity": 90,
+      "url": "https://crunchyroll.com/news/latest/2026/12/19/jujutsu-kaisen-season-4-anime-1st-trailer-october-2027-premiere",
+      "auto": true,
+      "content": [
+        "Crunchyroll News, bu Jujutsu Kaisen gelişmesini 19 Aralık 2026 tarihinde yayımladı.",
+        "Kaynağın özgün özeti: The new JUJUTSU KAISEN season also released a new trailer at Jump Festa",
+        "Bu madde otomatik canlı haber akışından alınmıştır. En güncel ve eksiksiz bilgi için aşağıdaki resmî kaynak düğmesini kullan."
+      ],
+      "highlights": [
+        "Otomatik canlı akış",
+        "Crunchyroll News",
+        "Kaynak bağlantısı doğrulandı"
+      ]
+    },
     {
       "id": "live-4c586607363c6f",
       "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
