@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:16:56.639Z",
+  "updatedAt": "2026-12-20T17:24:08.725Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -16,6 +16,30 @@
     }
   ],
   "items": [
+    {
+      "id": "live-eb5b5622ccbbfa",
+      "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T13:11:00.000Z",
+      "category": "Oyun",
+      "source": "Crunchyroll News",
+      "img": "img/characters/yuji.webp",
+      "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
+      "readTime": 1,
+      "popularity": 90,
+      "url": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
+      "auto": true,
+      "content": [
+        "Crunchyroll News, bu Jujutsu Kaisen gelişmesini 20 Aralık 2026 tarihinde yayımladı.",
+        "Kaynağın özgün özeti: Game from Vampire Survivors developer poncle launches in 2027",
+        "Bu madde otomatik canlı haber akışından alınmıştır. En güncel ve eksiksiz bilgi için aşağıdaki resmî kaynak düğmesini kullan."
+      ],
+      "highlights": [
+        "Otomatik canlı akış",
+        "Crunchyroll News",
+        "Kaynak bağlantısı doğrulandı"
+      ]
+    },
     {
       "id": "live-428021218b10a0",
       "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
