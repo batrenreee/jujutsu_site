@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T05:00:15.187Z",
+  "updatedAt": "2026-12-20T12:16:56.639Z",
   "sources": [
     {
       "name": "Crunchyroll News",
@@ -26,7 +26,7 @@
       "img": "img/characters/gojo.webp",
       "excerpt": "MyAnimeList News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
       "readTime": 1,
-      "popularity": 90,
+      "popularity": 89,
       "url": "https://myanimelist.net/news/75069587?_location=rss",
       "auto": true,
       "content": [
@@ -50,7 +50,7 @@
       "img": "img/characters/gojo.webp",
       "excerpt": "Crunchyroll News, Jujutsu Kaisen ile ilgili yeni bir gelişme yayımladı. Ayrıntıları kaynak sayfasından doğrulayabilirsin.",
       "readTime": 1,
-      "popularity": 90,
+      "popularity": 89,
       "url": "https://crunchyroll.com/news/latest/2026/12/19/jujutsu-kaisen-season-4-anime-1st-trailer-october-2027-premiere",
       "auto": true,
       "content": [
